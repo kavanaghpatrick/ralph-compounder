@@ -14,11 +14,11 @@ fi
 if echo "$COMMAND" | grep -qE 'git\s+push\s+.*--force|git\s+push\s+-f\b'; then
   # Extract branch name for context
   BRANCH=$(echo "$COMMAND" | grep -oE '[^ ]+$' || echo "unknown")
-  jq -n '{
+  jq -n --arg branch "$BRANCH" '{
     hookSpecificOutput: {
       hookEventName: "PreToolUse",
       permissionDecision: "ask",
-      permissionDecisionReason: "Force push will overwrite remote history. Branch: '"$BRANCH"'"
+      permissionDecisionReason: ("Force push will overwrite remote history. Branch: " + $branch)
     }
   }'
   exit 0
@@ -43,11 +43,11 @@ if echo "$COMMAND" | grep -qE 'rm\s+-r[f]?\s+' || echo "$COMMAND" | grep -qE 'rm
   # Hard deny catastrophic targets
   case "$TARGET" in
     /|"~"|'$HOME'|'$CLAUDE_PROJECT_DIR'|.)
-      jq -n '{
+      jq -n --arg target "$TARGET" '{
         hookSpecificOutput: {
           hookEventName: "PreToolUse",
           permissionDecision: "deny",
-          permissionDecisionReason: "Catastrophic delete blocked. Target: '"$TARGET"'"
+          permissionDecisionReason: ("Catastrophic delete blocked. Target: " + $target)
         }
       }'
       exit 0
@@ -62,11 +62,11 @@ if echo "$COMMAND" | grep -qE 'rm\s+-r[f]?\s+' || echo "$COMMAND" | grep -qE 'rm
   esac
 
   # Ask for everything else
-  jq -n '{
+  jq -n --arg target "$TARGET" '{
     hookSpecificOutput: {
       hookEventName: "PreToolUse",
       permissionDecision: "ask",
-      permissionDecisionReason: "Recursive delete of '"$TARGET"'. Verify this is intended."
+      permissionDecisionReason: ("Recursive delete of " + $target + ". Verify this is intended.")
     }
   }'
   exit 0
