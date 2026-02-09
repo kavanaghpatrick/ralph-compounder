@@ -208,23 +208,23 @@ Ralph Compounder includes a Bun/TypeScript CLI that converts Claude Code plugins
 
 ```bash
 # Convert to OpenCode format
-bunx @every-env/ralph-compounder install ralph-compounder --to opencode
+bunx @kavanaghpatrick/ralph-compounder install ralph-compounder --to opencode
 
 # Convert to Codex format
-bunx @every-env/ralph-compounder install ralph-compounder --to codex
+bunx @kavanaghpatrick/ralph-compounder install ralph-compounder --to codex
 
 # Both at once
-bunx @every-env/ralph-compounder install ralph-compounder --to opencode --also codex
+bunx @kavanaghpatrick/ralph-compounder install ralph-compounder --to opencode --also codex
 ```
 
 ### Sync Personal Config
 
 ```bash
 # Sync your ~/.claude/ skills and MCP servers to OpenCode
-bunx @every-env/ralph-compounder sync --target opencode
+bunx @kavanaghpatrick/ralph-compounder sync --target opencode
 
 # Sync to Codex
-bunx @every-env/ralph-compounder sync --target codex
+bunx @kavanaghpatrick/ralph-compounder sync --target codex
 ```
 
 Skills are symlinked (not copied) so changes in Claude Code reflect immediately.
