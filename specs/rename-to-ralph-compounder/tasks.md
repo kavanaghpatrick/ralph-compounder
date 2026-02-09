@@ -12,7 +12,7 @@ generated: auto
 
 Focus: Rename directory and all code-breaking references so tests pass.
 
-- [ ] 1.1 Rename plugin directory
+- [x] 1.1 Rename plugin directory
   - **Do**: Run `git mv plugins/compound-engineering plugins/ralph-compounder` to rename the directory while preserving git history.
   - **Files**: `plugins/compound-engineering/` -> `plugins/ralph-compounder/`
   - **Done when**: `ls plugins/ralph-compounder/.claude-plugin/plugin.json` succeeds and `ls plugins/compound-engineering` fails

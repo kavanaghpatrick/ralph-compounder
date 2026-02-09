@@ -10,7 +10,7 @@
   },
   "plugins": [
     {
-      "name": "compound-engineering",
+      "name": "ralph-compounder",
       "description": "AI-powered development tools that get smarter with every use. Make each unit of engineering work easier than the last. Includes 29 specialized agents, 24 commands, and 18 skills.",
       "version": "2.31.0",
       "author": {
@@ -18,9 +18,9 @@
         "url": "https://github.com/kieranklaassen",
         "email": "kieran@every.to"
       },
-      "homepage": "https://github.com/EveryInc/compound-engineering-plugin",
-      "tags": ["ai-powered", "compound-engineering", "workflow-automation", "code-review", "quality", "knowledge-management", "image-generation"],
-      "source": "./plugins/compound-engineering"
+      "homepage": "https://github.com/EveryInc/ralph-compounder",
+      "tags": ["ai-powered", "ralph-compounder", "workflow-automation", "code-review", "quality", "knowledge-management", "image-generation"],
+      "source": "./plugins/ralph-compounder"
     },
     {
       "name": "coding-tutor",
@@ -29,7 +29,7 @@
       "author": {
         "name": "Nityesh Agarwal"
       },
-      "homepage": "https://github.com/EveryInc/compound-engineering-plugin",
+      "homepage": "https://github.com/EveryInc/ralph-compounder",
       "tags": ["coding", "programming", "tutorial", "learning", "spaced-repetition", "education"],
       "source": "./plugins/coding-tutor"
     }

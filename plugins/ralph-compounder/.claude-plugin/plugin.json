@@ -1,5 +1,5 @@
 {
-  "name": "compound-engineering",
+  "name": "ralph-compounder",
   "version": "2.31.0",
   "description": "AI-powered development tools. 29 agents, 24 commands, 18 skills, 1 MCP server for code review, research, design, and workflow automation.",
   "author": {
@@ -8,11 +8,11 @@
     "url": "https://github.com/kieranklaassen"
   },
   "homepage": "https://every.to/source-code/my-ai-had-already-fixed-the-code-before-i-saw-it",
-  "repository": "https://github.com/EveryInc/compound-engineering-plugin",
+  "repository": "https://github.com/EveryInc/ralph-compounder",
   "license": "MIT",
   "keywords": [
     "ai-powered",
-    "compound-engineering",
+    "ralph-compounder",
     "workflow-automation",
     "code-review",
     "rails",

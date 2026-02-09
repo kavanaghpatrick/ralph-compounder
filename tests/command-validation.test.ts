@@ -3,11 +3,11 @@ import { parseFrontmatter } from "../src/utils/frontmatter"
 import { promises as fs } from "fs"
 import path from "path"
 
-const COMMANDS_DIR = path.join(import.meta.dir, "..", "plugins", "compound-engineering", "commands")
+const COMMANDS_DIR = path.join(import.meta.dir, "..", "plugins", "ralph-compounder", "commands")
 const WORKFLOWS_DIR = path.join(COMMANDS_DIR, "workflows")
 
 const REMOVED_TOOL_PATTERNS = [
-  /mcp__plugin_compound-engineering_pw__/,
+  /mcp__plugin_ralph-compounder_pw__/,
 ]
 
 async function discoverCommands(): Promise<string[]> {

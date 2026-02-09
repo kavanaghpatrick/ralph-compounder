@@ -1,0 +1,13 @@
+{
+  "source": "plan",
+  "name": "rename-to-ralph-compounder",
+  "basePath": "./specs/rename-to-ralph-compounder",
+  "phase": "execution",
+  "taskIndex": 0,
+  "totalTasks": 18,
+  "taskIteration": 1,
+  "maxTaskIterations": 5,
+  "globalIteration": 1,
+  "maxGlobalIterations": 100,
+  "commitSpec": false
+}

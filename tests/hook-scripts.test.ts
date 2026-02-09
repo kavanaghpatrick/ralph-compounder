@@ -5,7 +5,7 @@ const SCRIPTS_DIR = path.join(
   import.meta.dir,
   "..",
   "plugins",
-  "compound-engineering",
+  "ralph-compounder",
   "hooks",
   "scripts"
 )

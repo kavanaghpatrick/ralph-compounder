@@ -1,10 +1,10 @@
 {
-  "name": "@every-env/compound-plugin",
+  "name": "@every-env/ralph-compounder",
   "version": "0.3.0",
   "type": "module",
   "private": false,
   "bin": {
-    "compound-plugin": "./src/index.ts"
+    "ralph-compounder": "./src/index.ts"
   },
   "publishConfig": {
     "access": "public"
