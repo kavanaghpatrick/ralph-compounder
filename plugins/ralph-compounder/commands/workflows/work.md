@@ -565,7 +565,7 @@ Before starting work, check for saved progress from a previous session:
 
    ---
 
-   [![Compound Engineered](https://img.shields.io/badge/Compound-Engineered-6366f1)](https://github.com/EveryInc/compound-engineering-plugin) 🤖 Generated with [Claude Code](https://claude.com/claude-code)
+   [![Compound Engineered](https://img.shields.io/badge/Compound-Engineered-6366f1)](https://github.com/EveryInc/ralph-compounder) 🤖 Generated with [Claude Code](https://claude.com/claude-code)
    EOF
    )"
    ```

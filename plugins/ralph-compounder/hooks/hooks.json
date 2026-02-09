@@ -1,5 +1,5 @@
 {
-  "description": "Safety guardrails for compound-engineering plugin. Prompts for confirmation before destructive operations.",
+  "description": "Safety guardrails for ralph-compounder plugin. Prompts for confirmation before destructive operations.",
   "hooks": {
     "PreToolUse": [
       {
