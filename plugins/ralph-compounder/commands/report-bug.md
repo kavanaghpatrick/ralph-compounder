@@ -101,7 +101,7 @@ Use the GitHub CLI to create the issue:
 
 ```bash
 gh issue create \
-  --repo EveryInc/ralph-compounder \
+  --repo kavanaghpatrick/ralph-compounder \
   --title "[ralph-compounder] Bug: [Brief description]" \
   --body "[Formatted bug report from Step 3]" \
   --label "bug,ralph-compounder"
@@ -110,7 +110,7 @@ gh issue create \
 **Note:** If labels don't exist, create without labels:
 ```bash
 gh issue create \
-  --repo EveryInc/ralph-compounder \
+  --repo kavanaghpatrick/ralph-compounder \
   --title "[ralph-compounder] Bug: [Brief description]" \
   --body "[Formatted bug report]"
 ```
@@ -127,7 +127,7 @@ After the issue is created:
 ```
 ✅ Bug report submitted successfully!
 
-Issue: https://github.com/EveryInc/ralph-compounder/issues/[NUMBER]
+Issue: https://github.com/kavanaghpatrick/ralph-compounder/issues/[NUMBER]
 Title: [ralph-compounder] Bug: [description]
 
 Thank you for helping improve the ralph-compounder plugin!

@@ -207,7 +207,7 @@ async function resolveGitHubPluginPath(pluginName: string): Promise<ResolvedPlug
 function resolveGitHubSource(): string {
   const override = process.env.COMPOUND_PLUGIN_GITHUB_SOURCE
   if (override && override.trim()) return override.trim()
-  return "https://github.com/EveryInc/ralph-compounder"
+  return "https://github.com/kavanaghpatrick/ralph-compounder"
 }
 
 async function cloneGitHubRepo(source: string, destination: string): Promise<void> {

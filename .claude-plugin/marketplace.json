@@ -18,7 +18,7 @@
         "url": "https://github.com/kieranklaassen",
         "email": "kieran@every.to"
       },
-      "homepage": "https://github.com/EveryInc/ralph-compounder",
+      "homepage": "https://github.com/kavanaghpatrick/ralph-compounder",
       "tags": ["ai-powered", "ralph-compounder", "workflow-automation", "code-review", "quality", "knowledge-management", "image-generation"],
       "source": "./plugins/ralph-compounder"
     },
@@ -29,7 +29,7 @@
       "author": {
         "name": "Nityesh Agarwal"
       },
-      "homepage": "https://github.com/EveryInc/ralph-compounder",
+      "homepage": "https://github.com/kavanaghpatrick/ralph-compounder",
       "tags": ["coding", "programming", "tutorial", "learning", "spaced-repetition", "education"],
       "source": "./plugins/coding-tutor"
     }
